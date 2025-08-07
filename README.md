@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Всем привет! 👋
+Меня зовут Евгения.
+Я начинающий QA-engineer (Manual testing) с опытом функционального и API-тестирования на учебных проектах
 <!--
 **Volodina-evg/Volodina-evg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
